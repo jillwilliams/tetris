@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: "Iceland";
+    background-color: lightblue;
+}
+
+.board {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* text: tetris */
+.board h1 {
+    font-size: 35px;
+    margin: 30px;
+}
+
+/* the container for both gameboards */
+.container {
+    display: flex;
+    flex-direction: row;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+/* gameboard size */
+.grid {
+    width: 200px;
+    height: 400px;
+    background-color: black;
+    /* border: 1px hotpink solid; */
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* styling the 200 divs */
+.grid div {
+    height: 20px;
+    width: 20px;
+    /* background-color: aqua; */
+}
+
+/* the new shape grid */
+.mini-grid {
+    width: 100px;
+    height: 100px;
+    margin-left: 160px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+    
+}
+
+.mini-grid div {
+    height: 25px;
+    width: 25px;
+    
+
+}
+
+#start-button {
+    width: 140px;
+    height: 40px;
+    margin-top: 130px;
+    margin-left: -118px;
+    font-family: inherit;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-size: 20px;
+
+}
+
+/* the span id for score */
+#score {
+    color: red;
+    font-size: 25px;
+}
