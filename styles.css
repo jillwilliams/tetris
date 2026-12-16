@@ -36,10 +36,11 @@ body {
 .grid {
     width: 200px;
     height: 400px;
-    background-color: black;
+    background-color: lightyellow;
     /* border: 1px hotpink solid; */
     display: flex;
     flex-wrap: wrap;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.8);
 }
 
 /* styling the 200 divs */
@@ -47,6 +48,8 @@ body {
     height: 20px;
     width: 20px;
     /* background-color: aqua; */
+    box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+    
 }
 
 /* the new shape grid */
@@ -56,17 +59,25 @@ body {
     margin-left: 160px;
     display: flex;
     flex-wrap: wrap;
-    background-color: black;
+    background-color: lightyellow;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
     
 }
 
 .mini-grid div {
     height: 25px;
     width: 25px;
-    
-
+    box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
 }
 
+/* next piece text */
+.mini-grid h1 {
+    font-size: 20px;
+    margin-top: -30px;
+    margin-left: 8px;
+}
+
+/* start button */
 #start-button {
     width: 140px;
     height: 40px;
@@ -76,11 +87,17 @@ body {
     border: 2px solid black;
     border-radius: 20px;
     font-size: 20px;
-
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
 }
 
 /* the span id for score */
 #score {
     color: red;
     font-size: 25px;
+}
+
+.taken {
+    
+    border: none;
+    outline: none;
 }
